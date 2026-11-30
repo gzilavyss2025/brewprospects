@@ -1,5 +1,5 @@
 {
-  "generatedAt": "2026-11-19T19:09:05.119Z",
+  "generatedAt": "2026-11-30T23:40:08.250Z",
   "source": "https://www.mlb.com/prospects/stats/top-prospects?type=all&minPA=1",
   "prospects": [
     {
@@ -280,7 +280,7 @@
       "position": "OF",
       "levelRaw": "ALL (2)",
       "statLine": ".302, 16 HR, 74 RBI",
-      "age": 18
+      "age": 19
     },
     {
       "orgRank": 30,
