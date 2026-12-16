@@ -1,4 +1,4 @@
-{"generatedAt":"2026-12-12T03:42:37.777Z",
+{"generatedAt":"2026-12-16T04:51:30.689Z",
 "season":2026,
 "columns":{"hitting":["gamePk","date","gameNumber","club","oppId","isHome","isWin","pa","ab","h","d","t","hr","r","rbi","bb","so","hbp","sf"],"pitching":["gamePk","date","gameNumber","club","oppId","isHome","isWin","gs","outs","h","r","er","bb","so","bf"]},
 "clubColumns":["sportId","teamId","team"],
