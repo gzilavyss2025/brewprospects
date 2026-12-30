@@ -1,5 +1,5 @@
 {
-  "generatedAt": "2026-12-16T04:51:11.663Z",
+  "generatedAt": "2026-12-30T17:59:42.956Z",
   "source": "https://www.mlb.com/prospects/stats/top-prospects?type=all&minPA=1",
   "prospects": [
     {
@@ -220,7 +220,7 @@
       "position": "RHP",
       "levelRaw": "ALL (2)",
       "statLine": "124.0 IP, 3.85 ERA, 112 SO",
-      "age": 25
+      "age": 26
     },
     {
       "orgRank": 24,
